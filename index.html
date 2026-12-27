@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="tr" data-type="service">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#142238" />
+  <meta name="page-type" content="service" />
+  <meta name="site-kind" content="other" />
+  <title>Malatya Oto Kurtarma — 7/24 Kesintisiz Çekici & Yol Yardım</title>
+  <meta name="description" content="Malatya merkez ve tüm ilçelerinde 7/24 en yakın çekiciyi 40 saniyede çağırın. Battalgazi, Yeşilyurt, Çevre Yolu ve tüm ilçelere hızlı yol yardım." />
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Üst Menü -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#" class="brand" aria-label="Malatya Oto Kurtarma Ana Sayfa">
+        <img src="assets/logo.jpg" alt="Malatya Oto Kurtarma Logo" class="brand-logo" />
+        <span class="brand-text">
+          <strong>Malatya Oto Kurtarma</strong>
+          <small>MALATYA · 7/24 KESİNTİSİZ HİZMET</small>
+        </span>
+      </a>
+      <div class="nav-actions">
+        <a href="https://instagram.com/malatya_kalac_express" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">📷 @malatya_kalac_express</a>
+        <a href="tel:+905312963527" class="btn btn-primary btn-sm nav-phone">☎ 0531 296 35 27</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main wide">
+    <!-- Hero & Talep Formu -->
+    <section class="hero split" id="cagir">
+      <!-- Sol Kolon: Değer Önerisi -->
+      <div class="hero-copy">
+        <div class="pill live-pill">
+          <span class="dot-live" aria-hidden="true"></span>
+          <span>7/24 Kesintisiz Hizmet · 8 çekici şu an vardiyada</span>
+        </div>
+
+        <h1>
+          Malatya'da yolda mı kaldınız?
+          <span class="accent">En yakın çekici yolda.</span>
+        </h1>
+
+        <p class="lead">
+          Malatya merkez ve tüm ilçelerinden Adıyaman ve Gaziantep illerine kadar talebiniz aktif çekicilere saniyeler içinde iletilir. İlk kabul eden çekici sizi arar, tahmini bütçeyi önceden görürsünüz.
+        </p>
+
+        <div class="trust-pills">
+          <span class="pill">✓ Talep ücretsiz</span>
+          <span class="pill">✓ Ödeme çekiciye</span>
+          <span class="pill">✓ Ortalama 1 dk'da kabul</span>
+          <span class="pill">🚗 🏍️ 🛻 🚚 🚜 tüm araçlar</span>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <b>8</b>
+            <span>vardiyalı çekici</span>
+          </div>
+          <div class="hero-stat">
+            <b>142</b>
+            <span>tamamlanan kurtarma</span>
+          </div>
+          <div class="hero-stat">
+            <b>1 dk</b>
+            <span>ortalama kabul</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sağ Kolon: Yapışkan Talep Formu -->
+      <div class="hero-form-wrap">
+        <form class="card form-card" id="towForm" novalidate>
+          <div class="form-head">
+            <div>
+              <h2>Çekici çağır</h2>
+              <p>40 saniyede tamam, 3 adım</p>
+            </div>
+            <span class="pill live-pill sm">
+              <span class="dot-live" aria-hidden="true"></span>
+              canlı
+            </span>
+          </div>
+
+          <!-- Adım 1: Araç Tipi -->
+          <div class="step-block">
+            <label class="lbl">1. Aracınız (zorunlu değil)</label>
+            <div class="vehicle-grid" role="radiogroup" aria-label="Araç tipi seçimi">
+              <button type="button" class="veh-btn active" data-veh="Otomobil" data-mult="1">
+                <span>🚗</span><small>Otomobil</small>
+              </button>
+              <button type="button" class="veh-btn" data-veh="Motosiklet" data-mult="0.85">
+                <span>🏍️</span><small>Motosiklet</small>
+              </button>
+              <button type="button" class="veh-btn" data-veh="Kamyonet" data-mult="1.25">
+                <span>🛻</span><small>Kamyonet</small>
+              </button>
+              <button type="button" class="veh-btn" data-veh="Kamyon" data-mult="1.8">
+                <span>🚚</span><small>Kamyon</small>
+              </button>
+              <button type="button" class="veh-btn" data-veh="Tır" data-mult="2.4">
+                <span>🚛</span><small>Tır</small>
+              </button>
+              <button type="button" class="veh-btn" data-veh="Otobüs" data-mult="2.2">
+                <span>🚌</span><small>Otobüs</small>
+              </button>
+              <button type="button" class="veh-btn" data-veh="Traktör" data-mult="1.6">
+                <span>🚜</span><small>Traktör</small>
+              </button>
+              <button type="button" class="veh-btn" data-veh="ATV / UTV" data-mult="0.9">
+                <span>🏎️</span><small>ATV / UTV</small>
+              </button>
+              <button type="button" class="veh-btn" data-veh="Diğer" data-mult="1.1">
+                <span>⚙️</span><small>Diğer</small>
+              </button>
+            </div>
+          </div>
+
+          <!-- Adım 2: Konum -->
+          <div class="step-block">
+            <div class="lbl-row">
+              <label class="lbl" for="pickupInput">2. Konum</label>
+              <button type="button" class="geo-btn" id="geoBtn">📍 Konumumu kullan</button>
+            </div>
+
+            <div class="route-box">
+              <div class="route-line" aria-hidden="true">
+                <span class="pt pt-a">A</span>
+                <span class="stem"></span>
+                <span class="pt pt-b">B</span>
+              </div>
+              <div class="route-inputs">
+                <div class="input-group">
+                  <input
+                    type="text"
+                    id="pickupInput"
+                    list="malatyaPlaces"
+                    placeholder="Kaldığınız nokta * (ör. Bostanbaşı, Çevre Yolu)"
+                    required
+                  />
+                </div>
+                <div class="input-group">
+                  <input
+                    type="text"
+                    id="dropoffInput"
+                    list="malatyaPlaces"
+                    placeholder="Nereye götürülecek? (ör. Yeşilyurt Sanayi)"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <label class="check-row">
+              <input type="checkbox" id="unknownDropoff" />
+              <span>Nereye gideceğimi bilmiyorum (en yakın sanayi / otopark)</span>
+            </label>
+
+            <datalist id="malatyaPlaces">
+              <!-- Malatya İlçeleri -->
+              <option value="Battalgazi, Malatya"></option>
+              <option value="Yeşilyurt, Malatya"></option>
+              <option value="Akçadağ, Malatya"></option>
+              <option value="Arapgir, Malatya"></option>
+              <option value="Arguvan, Malatya"></option>
+              <option value="Darende, Malatya"></option>
+              <option value="Doğanşehir, Malatya"></option>
+              <option value="Doğanyol, Malatya"></option>
+              <option value="Hekimhan, Malatya"></option>
+              <option value="Kale, Malatya"></option>
+              <option value="Kuluncak, Malatya"></option>
+              <option value="Pütürge, Malatya"></option>
+              <option value="Yazıhan, Malatya"></option>
+              <!-- Adıyaman ve İlçeleri -->
+              <option value="Adıyaman Merkez"></option>
+              <option value="Besni, Adıyaman"></option>
+              <option value="Çelikhan, Adıyaman"></option>
+              <option value="Gerger, Adıyaman"></option>
+              <option value="Gölbaşı, Adıyaman"></option>
+              <option value="Kahta, Adıyaman"></option>
+              <option value="Samsat, Adıyaman"></option>
+              <option value="Sincik, Adıyaman"></option>
+              <option value="Tut, Adıyaman"></option>
+              <!-- Gaziantep ve İlçeleri -->
+              <option value="Gaziantep Merkez"></option>
+              <option value="Şahinbey, Gaziantep"></option>
+              <option value="Şehitkamil, Gaziantep"></option>
+              <option value="Oğuzeli, Gaziantep"></option>
+              <option value="Nizip, Gaziantep"></option>
+              <option value="İslahiye, Gaziantep"></option>
+              <option value="Nurdağı, Gaziantep"></option>
+              <option value="Araban, Gaziantep"></option>
+              <option value="Karkamış, Gaziantep"></option>
+              <option value="Yavuzeli, Gaziantep"></option>
+            </datalist>
+          </div>
+
+          <!-- Adım 3: İletişim -->
+          <div class="step-block">
+            <label class="lbl">3. İletişim</label>
+            <div class="two-col">
+              <input type="text" id="nameInput" placeholder="Ad Soyad *" required />
+              <input type="tel" id="phoneInput" placeholder="Telefon * (05XX...)" required />
+            </div>
+            <div class="two-col mt-8">
+              <input type="text" id="plateInput" placeholder="Plaka (opsiyonel, ör. 44 AB 123)" />
+              <select id="paymentSelect" aria-label="Ödeme yöntemi">
+                <option value="Nakit">Ödeme: Nakit</option>
+                <option value="Kredi kartı (POS)">Ödeme: Kredi kartı (POS)</option>
+                <option value="Havale / EFT">Ödeme: Havale / EFT</option>
+              </select>
+            </div>
+            <textarea id="noteInput" rows="2" class="mt-8" placeholder="Not (opsiyonel: teker kilitli, otopark çıkışı, arıza vb.)"></textarea>
+          </div>
+
+          <!-- Tahmini Fiyat & Gönder -->
+          <div class="quote-strip">
+            <div class="quote-info">
+              <small>ORTALAMA FİYAT</small>
+              <div class="amt" id="quoteAmt">— ₺</div>
+              <p id="quoteDesc">Kaldığınız noktayı seçin, Malatya içi tahmini bütçe burada görünür.</p>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">Çekici çağır →</button>
+          </div>
+
+          <p class="form-foot-note">
+            Talep oluşturmak ücretsizdir. Çekicinin verdiği fiyatı kabul etmezseniz ücret doğmaz.
+          </p>
+          <div id="formFeedback" class="feedback" hidden></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Nasıl Çalışır -->
+    <section class="sec" id="nasil-calisir">
+      <div class="sec-head">
+        <h2>3 adımda yoldasınız</h2>
+        <p>Talebiniz Malatya'daki en yakın aktif çekicilere mesafe sırasına göre iletilir; yanıt vermeyen çekici pas geçilir ve iş sıradakine aktarılır.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card step-card">
+          <span class="step-badge">📍 1. adım</span>
+          <h3>Konumunu bırak</h3>
+          <p>Malatya içi adresinizi yazın veya tek dokunuşla GPS konumunuzu paylaşın; araç tipi seçimi isteğe bağlıdır.</p>
+        </article>
+        <article class="card step-card">
+          <span class="step-badge">🛰️ 2. adım</span>
+          <h3>En yakına bildirilir</h3>
+          <p>Konumunuza en yakın 3 çekiciye aynı anda bildirim ve sesli uyarı gider. 60 saniye içinde ilk kabul eden işi alır.</p>
+        </article>
+        <article class="card step-card">
+          <span class="step-badge">🤝 3. adım</span>
+          <h3>Fiyatta anlaşın</h3>
+          <p>Çekici sizi doğrudan arar; tutarı onaylarsanız iş kilitlenir ve çekicinin gelişini canlı izleyebilirsiniz.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- İkili Aksiyon: Çekici Ağı & Talep Takip -->
+    <section class="sec grid-2" id="takip">
+      <article class="card action-card">
+        <div class="action-head">
+          <h3>🚛 Çekici ağına katılın</h3>
+          <span class="pill live-pill sm"><span class="dot-live" aria-hidden="true"></span> 8 kayıtlı çekici</span>
+        </div>
+        <p>Malatya merkez ve ilçelerinde çekici aracınızla hizmet veriyorsanız ağımıza katılın. Müsait olmadığınızda pas geçmeniz puanınızı düşürmez.</p>
+        <div class="action-btns">
+          <a href="tel:+905312963527" class="btn btn-dark">Merkezi ara</a>
+          <a href="https://wa.me/905312963527?text=Merhaba%2C%20Malatya%20%C3%A7ekici%20a%C4%9F%C4%B1na%20kat%C4%B1lmak%20istiyorum." target="_blank" rel="noopener" class="btn btn-ghost">WhatsApp ile yaz</a>
+          <a href="https://instagram.com/malatya_kalac_express" target="_blank" rel="noopener" class="btn btn-ghost">📷 Instagram</a>
+        </div>
+      </article>
+
+      <article class="card action-card">
+        <h3>🔎 Talebimi izle</h3>
+        <p>Oluşturduğunuz talep numarasını girerek çekicinizin durumunu ve tahmini varış süresini görüntüleyin.</p>
+        <form class="track-form" id="trackForm">
+          <input type="text" id="trackCode" placeholder="Örn: MLT261227-408" required />
+          <button type="submit" class="btn btn-ghost">İzle</button>
+        </form>
+        <div id="trackResult" class="track-result" hidden></div>
+      </article>
+    </section>
+
+    <!-- Sık Sorulan Sorular -->
+    <section class="sec" id="sss">
+      <div class="sec-head">
+        <h2>Sık sorulan sorular</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq">
+          <summary>Fiyatı kim belirliyor?</summary>
+          <p>Sistem, seçtiğiniz Malatya içi güzergaha göre ortalama bir fiyat bandı gösterir. Kesin tutarı sizi arayan çekici ile telefonda netleştirirsiniz; fiyatı uygun bulmazsanız ücretsiz iptal edebilirsiniz.</p>
+        </details>
+        <details class="faq">
+          <summary>Kaç çekiciye bildiriliyor?</summary>
+          <p>Talebiniz varsayılan olarak konumunuza en yakın 3 aktif çekiciye aynı anda iletilir. 60 saniye içinde yanıt gelmezse sistem otomatik olarak sıradaki en yakın çekicilere yönlendirir.</p>
+        </details>
+        <details class="faq">
+          <summary>Hangi araçları çekiyorsunuz?</summary>
+          <p>Otomobil, motosiklet, kamyonet, kamyon, tır, otobüs, traktör ve ATV dahil tüm araçlar için destek sağlanır. Ağır ticari araçlar doğrudan ağır kurtarıcı operatörlerine yönlendirilir.</p>
+        </details>
+        <details class="faq">
+          <summary>Malatya dışındaki illere de hizmet var mı?</summary>
+          <p>Evet. Malatya'nın tüm ilçelerinin (Battalgazi, Yeşilyurt, Akçadağ, Darende, Doğanşehir, Hekimhan, Yazıhan, Kale, Pütürge, Arguvan, Arapgir, Kuluncak, Doğanyol) yanı sıra Adıyaman ve Gaziantep illeri ile tüm ilçelerinde de 7/24 çekici hizmeti verilmektedir.</p>
+        </details>
+        <details class="faq">
+          <summary>Ödemeyi nasıl yapıyorum?</summary>
+          <p>Ödemeyi doğrudan çekici operatörüne nakit, POS cihazıyla kredi kartı veya havale/EFT olarak yapabilirsiniz. Platformumuz ekstra komisyon veya aracı ücreti eklemez.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobil Alt Hızlı Bar -->
+  <div class="mobile-bar">
+    <a href="tel:+905312963527" class="btn btn-dark">☎ Hemen Ara</a>
+    <a href="https://wa.me/905312963527?text=Merhaba%2C%20Malatya%20i%C3%A7in%20%C3%A7ekici%20talep%20ediyorum." target="_blank" rel="noopener" class="btn btn-primary">WhatsApp</a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="foot">
+    <div class="foot-inner">
+      <div>
+        <strong>Malatya Oto Kurtarma</strong>
+        <p>İşletme Sahibi: Yusuf Kalaç · Malatya, Adıyaman, Gaziantep · 7/24 Kesintisiz Hizmet · 0531 296 35 27</p>
+      </div>
+      <div class="foot-links">
+        <a href="#cagir">Çekici çağır</a>
+        <a href="https://instagram.com/malatya_kalac_express" target="_blank" rel="noopener">@malatya_kalac_express</a>
+        <a href="#sss">Sık sorulan sorular</a>
+      </div>
+    </div>
+    <div class="foot-copy">© 2026 Malatya Oto Kurtarma — Yusuf Kalaç · Tüm hakları saklıdır.</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
